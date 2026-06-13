@@ -1,0 +1,8 @@
+temperature,fromUnit,toUnit,expected
+0,celsius,fahrenheit,32.0
+100,celsius,fahrenheit,212.0
+0,kelvin,celsius,-273.15
+-274,celsius,fahrenheit,NaN
+-460,fahrenheit,celsius,NaN
+-1,kelvin,celsius,NaN
+0,invalid,celsius,NaN
